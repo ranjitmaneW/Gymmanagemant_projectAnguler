@@ -1,0 +1,109 @@
+/* Background Gradient */
+.membership-wrapper {
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #2d1a15, #4a2e22, #7a5230);
+  min-height: 100vh;
+  color: #fff;
+}
+
+/* Heading */
+.heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.heading h2 {
+  font-size: 38px;
+  font-weight: bold;
+  color: #ffcc66;
+}
+
+.heading p {
+  color: #ffe8c6;
+  font-size: 18px;
+}
+
+/* Plan Box */
+.plans-box {
+  display: flex;
+  justify-content: center;
+  gap: 35px;
+  flex-wrap: wrap;
+}
+
+/* Glass Card Effect */
+.plan-card {
+  width: 270px;
+  padding: 25px;
+  border-radius: 20px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  transition: 0.4s;
+  position: relative;
+}
+
+/* Hover Effect */
+.plan-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.4);
+}
+
+/* Highlighted Card */
+.highlight {
+  border: 2px solid gold;
+  background: rgba(255, 215, 0, 0.15);
+}
+
+.tag {
+  position: absolute;
+  top: -10px;
+  right: 15px;
+  background: gold;
+  color: #000;
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+/* Price */
+.price {
+  font-size: 30px;
+  font-weight: bold;
+  margin: 15px 0;
+  color: #ffcc66;
+}
+
+/* List */
+.plan-card ul {
+  text-align: left;
+  margin: 15px 0;
+  padding-left: 15px;
+}
+
+.plan-card ul li {
+  margin: 10px 0;
+  list-style: none;
+  font-size: 16px;
+}
+
+/* Button */
+.btn {
+  margin-top: 15px;
+  background: gold;
+  color: #000;
+  padding: 12px 20px;
+  border-radius: 10px;
+  border: none;
+  font-size: 17px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ffef9f;
+}

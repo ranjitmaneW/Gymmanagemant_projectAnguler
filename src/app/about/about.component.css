@@ -1,0 +1,75 @@
+/* Remove global h2 or keep minimal */
+h2 {
+  margin-bottom: 15px;
+}
+
+
+@media (max-width: 600px) {
+    .about-container {
+        width: 95%;
+    }
+
+    .logo {
+        width: 45px;
+        height: 45px;
+    }
+}
+
+
+/* WHY GYM SECTION */
+.why-gym-section {
+  padding: 60px 20px;
+  text-align: center;
+  background: #f8f9fa;
+}
+
+.why-gym-section h2 {
+  font-size: 34px;
+  font-weight: 700;
+  color: #222;
+}
+
+.sub-text {
+  font-size: 18px;
+  margin-bottom: 40px;
+  color: #555;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.why-card {
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+.icon {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 15px;
+}
+
+.why-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: #333;
+}
+
+.why-card p {
+  color: #555;
+  font-size: 15px;
+}

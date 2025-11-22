@@ -1,0 +1,32 @@
+ 
+    <!-- USER REGISTRATION FORM -->
+    <div class="form-container">
+      <h3>User Registration</h3>
+
+      <form (ngSubmit)="registerUser()">
+
+        <label>Name:</label>
+        <input type="text" [(ngModel)]="user.name" name="name" required>
+
+        <label>Email:</label>
+        <input type="email" [(ngModel)]="user.email" name="email" required>
+
+        <label>Password:</label>
+        <input type="password" [(ngModel)]="user.password" name="password" required>
+
+        <label>Location:</label>
+        <input type="text" [(ngModel)]="user.location" name="location" placeholder="Enter your location">
+
+        <button type="submit">Register</button>
+      </form>
+
+      <div class="output" *ngIf="submitted">
+        <h4>Registration Successful!</h4>
+        <p><strong>Name:</strong> {{ user.name }}</p>
+        <p><strong>Email:</strong> {{ user.email }}</p>
+        <p><strong>Location:</strong> {{ user.location }}</p>
+      </div>
+    </div>
+  <div class="map-box">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.303029008655!2d73.83973737491135!3d18.5152034825773!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d95a3ec8a877a33%3A0xffc9227a8c966785!2sSK%20Bit%20Software%20Solution%20Pvt%20Ltd!5e0!3m2!1sen!2sin!4v1763799775942!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+  </div>

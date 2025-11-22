@@ -1,0 +1,86 @@
+<!-- HERO SECTION -->
+<section class="hero">
+  <div class="hero-content">
+    <h3>GYM FITNESS CLUB</h3>
+    <h1>BHARAT GYM</h1>
+    <button class="join-btn">JOIN US</button>
+  </div>
+</section>
+
+<!-- TRAINERS SECTION -->
+<section class="trainer-section">
+  <h2 class="section-title">Famous GYM Trainers</h2>
+
+  <div class="trainer-grid">
+    <div class="trainer-card" *ngFor="let t of trainers">
+      <img [src]="t.image" alt="{{ t.name }}">
+      <h3>{{ t.name }}</h3>
+      <p>{{ t.description }}</p>
+      <p class="rating">⭐ {{ t.rating }}/5</p>
+      <button class="read-btn">Read More</button>
+    </div>
+  </div>
+</section>
+
+<!-- VIDEO SECTION -->
+<section class="video-section">
+  <h2 class="section-title">Workout Videos</h2>
+
+  <div class="video-grid">
+    <video controls src="assets/video1.mp4"></video>
+    <video controls src="assets/video2.mp4"></video>
+    <video controls src="assets/video3.mp4"></video>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery-section">
+  <h2 class="section-title red">MY GYM GALLERY</h2>
+
+  <div class="gallery-grid">
+    <img src="https://picsum.photos/500?random=1">
+    <img src="https://picsum.photos/500?random=2">
+    <img src="https://picsum.photos/500?random=3">
+    <img src="https://picsum.photos/500?random=4">
+    <img src="https://picsum.photos/500?random=5">
+    <img src="https://picsum.photos/500?random=6">
+    <img src="https://picsum.photos/500?random=7">
+    <img src="https://picsum.photos/500?random=8">
+    <img src="https://picsum.photos/500?random=9">
+  </div>
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section class="contact-section">
+  <div class="contact-form">
+    <h2>Contact Us</h2>
+
+    <form>
+      <input type="text" placeholder="Your Name" />
+      <input type="email" placeholder="Your Email" />
+      <textarea rows="4" placeholder="Your Message"></textarea>
+      <button>Send Message</button>
+    </form>
+  </div>
+
+  <div class="map-box">
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3783.303029008655!2d73.83973737491135!3d18.5152034825773!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d95a3ec8a877a33%3A0xffc9227a8c966785!2sSK%20Bit%20Software%20Solution%20Pvt%20Ltd!5e0!3m2!1sen!2sin!4v1763799775942!5m2!1sen!2sin"
+      allowfullscreen 
+      loading="lazy">
+    </iframe>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 BHARAT GYM | All Rights Reserved</p>
+
+  <div class="social">
+    <i>🌐</i>
+    <i>📘</i>
+    <i>▶️</i>
+    <i>📸</i>
+  </div>
+</footer>

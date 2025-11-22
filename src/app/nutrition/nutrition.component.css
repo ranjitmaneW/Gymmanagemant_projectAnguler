@@ -1,0 +1,80 @@
+.nutrition-container {
+  max-width: 1250px;
+  margin: auto;
+  padding: 30px;
+}
+
+.title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 8px;
+  color: #2c3e50;
+}
+
+.subtitle {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #555;
+}
+
+.nutrition-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.nutrition-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.nutrition-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.25);
+}
+
+.nutrition-card img {
+  width: 100%;
+  height: 180px;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.nutrition-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+  font-weight: 700;
+  color: #333;
+}
+
+.nutrition-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.nutrition-card ul li {
+  padding: 6px 0;
+  font-size: 16px;
+}
+
+.nutrition-card ul li::before {
+  content: "✔ ";
+  color: #16a085;
+  font-weight: bold;
+}
+
+.avoid {
+  color: #c0392b;
+  font-weight: 700;
+}
+
+.avoid::before {
+  content: "✘ ";
+  color: #e74c3c;
+}
