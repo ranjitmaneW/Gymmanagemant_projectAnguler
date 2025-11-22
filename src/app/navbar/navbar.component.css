@@ -131,3 +131,15 @@ body, html {
     margin-top: 10px;
   }
 }
+.login-btn {
+  padding: 8px 18px;
+  background: #ffcc00;
+  color: #000 !important;
+  border-radius: 5px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background: #ffaa00;
+}

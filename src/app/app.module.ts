@@ -13,7 +13,11 @@ import { GalleryComponent } from './gallery/gallery.component';
 import { MembershipComponent } from './membership/membership.component';
 import { TrainerComponent } from './trainer/trainer.component';
 import { ClassesComponent } from './classes/classes.component';
-import { NutritionComponent } from './nutrition/nutrition.component';   // <-- IMPORTANT
+import { NutritionComponent } from './nutrition/nutrition.component';
+import { LoginComponent } from './login/login.component';   // <-- IMPORTANT
+import { ReactiveFormsModule } from '@angular/forms';
+import { DashboardComponent } from './dashboard/dashboard.component';
+
 
 
 @NgModule({
@@ -27,12 +31,17 @@ import { NutritionComponent } from './nutrition/nutrition.component';   // <-- I
     MembershipComponent,
     TrainerComponent,
     ClassesComponent,
-    NutritionComponent
+    NutritionComponent,
+    LoginComponent,
+    DashboardComponent
+
+    
   ],
   imports: [
     BrowserModule,
     AppRoutingModule,  
-      FormsModule
+      FormsModule,
+      ReactiveFormsModule
 
   ],
   providers: [],
